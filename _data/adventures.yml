@@ -1,0 +1,54 @@
+- title: "Bungee Jumping in Thailand"
+  date: "2023"
+  location: "Thailand"
+  image_url: "https://drive.google.com/file/d/1mZBKNYSfJw81EbJdLnGUUSLg2Larfisw/view?usp=sharing"
+  description: |
+    Took the leap of faith with an exhilarating bungee jump in Thailand. 
+    An unforgettable rush of adrenaline!
+  activity_type: "extreme"
+
+- title: "Parasailing Adventure"
+  date: "2023"
+  location: "Thailand"
+  image_url: "https://drive.google.com/file/d/1OigKF2kHkVKpdg21fRWpoUMX9ef4zGfr/view?usp=sharing"
+  description: |
+    Soaring high above the crystal-clear waters while parasailing. 
+    The views were absolutely breathtaking!
+  activity_type: "adventure"
+
+- title: "Mountain Biking Expeditions"
+  date: "2024"
+  location: "Southeast Asia"
+  description: |
+    Exploring mountain trails and pushing limits on two wheels. 
+    Adventure awaits on every path!
+  activity_type: "outdoor"
+
+- title: "Free Climbing Adventures"
+  date: "2024"
+  location: "Various"
+  description: |
+    Conquering rock faces and testing physical and mental strength. 
+    Every climb is a new challenge.
+  activity_type: "extreme"
+
+- title: "Rafting Experiences"
+  date: "2024"
+  location: "Southeast Asia"
+  description: |
+    Navigating rapids and wild rivers. The perfect blend of teamwork and thrill!
+  activity_type: "water"
+
+- title: "Paragliding"
+  date: "2024"
+  location: "Various"
+  description: |
+    Flying like a bird with panoramic views of stunning landscapes below.
+  activity_type: "extreme"
+
+- title: "Kayaking Journeys"
+  date: "2024"
+  location: "Southeast Asia"
+  description: |
+    Peaceful paddles through mangroves and exciting adventures on open water.
+  activity_type: "water"

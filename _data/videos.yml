@@ -1,0 +1,19 @@
+# YouTube videos - Add your videos here as you publish them
+# Format:
+# - title: "Video Title"
+#   youtube_id: "VIDEO_ID" # Get from YouTube URL: youtube.com/watch?v=VIDEO_ID
+#   category: tech # or travel
+#   date: "2024-01-15"
+#   duration: "10:23"
+#   description: |
+#     Video description here
+
+# Example entries (replace with your actual videos):
+- title: "Coming Soon: Tech Tutorials & Travel Adventures"
+  youtube_id: ""
+  category: mixed
+  date: "2024-04-10"
+  duration: "TBD"
+  description: |
+    Subscribe to my YouTube channel for upcoming tech tutorials, coding tips, 
+    and adventure travel vlogs from around the world!

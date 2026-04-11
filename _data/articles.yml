@@ -1,0 +1,51 @@
+- title: "AWS Unification of accounts with zero downtime"
+  platform: LinkedIn
+  date: "2022-10-31"
+  url: "https://www.linkedin.com/pulse/aws-unification-accounts-zero-downtime-vimit-dhawan/"
+  excerpt: |
+    This article is about migrating AWS services from the source to the destination account without downtime. 
+    Learn about the technical challenges and solutions for seamless cloud migration.
+  tags:
+    - AWS
+    - DevOps
+    - Cloud Migration
+    - Zero Downtime
+
+- title: "MySQL and SpringBoot Application inside Docker Container"
+  platform: LinkedIn
+  date: "2020-12-29"
+  url: "https://www.linkedin.com/pulse/mysql-springboot-application-inside-docker-container-vimit-dhawan/"
+  excerpt: |
+    In this article, we will run MySQL inside a docker container, explore Docker networks, 
+    and learn about communication between containers and SpringBoot applications.
+  tags:
+    - Docker
+    - SpringBoot
+    - MySQL
+    - Containerization
+
+- title: "Create Generic and Improved Caching Docker File"
+  platform: LinkedIn
+  date: "2020-12-24"
+  url: "https://www.linkedin.com/pulse/create-generic-improved-caching-docker-file-vimit-dhawan/"
+  excerpt: |
+    Learn how to create optimized Dockerfiles with improved caching strategies for faster builds 
+    and better development workflow.
+  tags:
+    - Docker
+    - DevOps
+    - Best Practices
+    - Performance
+
+- title: "Functional Programming in Java"
+  platform: LinkedIn
+  date: "2020-11-15"
+  url: "https://www.linkedin.com/pulse/functional-programming-java-vimit-dhawan/"
+  excerpt: |
+    Explore functional programming concepts in Java, including lambda expressions, streams, 
+    and how to write cleaner, more maintainable code.
+  tags:
+    - Java
+    - Functional Programming
+    - Best Practices
+    - Software Development

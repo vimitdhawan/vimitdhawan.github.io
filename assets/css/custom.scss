@@ -1,0 +1,93 @@
+---
+---
+
+/* Custom Styles for Vimit's Portfolio */
+
+/* Improve card hover effects */
+.project-card:hover,
+.article-card:hover,
+.adventure-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Social media link hover effects */
+a[href*="linkedin.com"],
+a[href*="github.com"],
+a[href*="youtube.com"],
+a[href*="instagram.com"],
+a[href*="facebook.com"],
+a[href*="twitter.com"] {
+  transition: all 0.3s ease;
+}
+
+/* Smooth transitions for all interactive elements */
+.btn, button, a {
+  transition: all 0.2s ease-in-out;
+}
+
+/* Enhanced experience timeline */
+.experience-item {
+  transition: all 0.3s ease;
+}
+
+.experience-item:hover {
+  transform: translateX(5px);
+  border-left-color: var(--link-color);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .experience-item,
+  .project-card,
+  .article-card,
+  .adventure-card {
+    padding: 1rem !important;
+  }
+}
+
+/* Tags styling improvements */
+span[style*="border-radius: 15px"] {
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+/* Improve details/summary for FAQs */
+details summary:hover {
+  background: var(--card-bg);
+  padding-left: 1rem;
+}
+
+details[open] summary {
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--card-border-color);
+  padding-bottom: 1rem;
+}
+
+/* Custom styling for stats counters */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.adventure-card,
+.project-card,
+.article-card {
+  animation: fadeInUp 0.5s ease-out;
+}
+
+/* Print styles */
+@media print {
+  .sidebar,
+  #topbar-wrapper,
+  .social-icons,
+  button {
+    display: none !important;
+  }
+}

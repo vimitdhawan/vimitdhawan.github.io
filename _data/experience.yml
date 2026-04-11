@@ -1,0 +1,90 @@
+- company: DeliveryHero
+  role: Senior Software Engineer
+  location: Bangkok, Thailand
+  start_date: "2021-10"
+  end_date: "Present"
+  description: |
+    Leading global food delivery company operating across 50+ countries.
+    Led multi-account AWS migration project, standardizing infrastructure and enabling scalable account management.
+    Developed cost-saving strategies and built automated budget services for vendors.
+  technologies:
+    - Go
+    - AWS (ECS, Lambda, S3, SNS/SQS, DynamoDB, CloudWatch, RDS)
+    - Docker
+    - Kubernetes
+    - Datadog
+    - Grafana
+    - Kafka
+    - DroneCI
+    - GitHub Actions
+  achievements:
+    - Reduced AWS cloud costs by 50% through infrastructure re-architecture and resource consolidation
+    - Led multi-account AWS migration standardizing infrastructure across teams
+    - Built Automated Budget Service for vendors enabling real-time budget control and business growth
+    - Spearheaded incident management; conducted war rooms and cross-functional syncs
+    - Improved observability, CI/CD pipelines, and production deployment safety
+
+- company: Agoda
+  role: Software Engineer
+  location: Bangkok, Thailand
+  start_date: "2019-10"
+  end_date: "2021-09"
+  description: |
+    Leading online travel company focused on global flight and hotel bookings.
+    Improved service reliability for flight suppliers and led development of Content Engine Service
+    to integrate new suppliers and expand inventory.
+  technologies:
+    - Scala
+    - MSSQL
+    - Redis
+    - Kafka
+    - REST
+    - gRPC
+    - Cassandra
+    - Grafana
+  achievements:
+    - Reduced supplier failure rate from 20% to 5%, significantly improving user experience and revenue
+    - Boosted flight bookings by 15% through expanded content coverage and supplier integration
+    - Performed root cause analysis and enhanced monitoring for critical services
+    - Led design reviews focusing on latency reduction, cache optimization, and failover strategies
+
+- company: Orange
+  role: Senior Software Engineer
+  location: India
+  start_date: "2018-10"
+  end_date: "2019-09"
+  description: |
+    Multinational telecom company offering IT and enterprise services.
+    Built multi-threaded parallel request library to optimize internal API performance
+    and automated manual workflows through scheduled bulk upload services.
+  technologies:
+    - Java
+    - MySQL
+    - RabbitMQ
+    - Jenkins
+    - REST
+    - gRPC
+  achievements:
+    - Significantly reduced response times for high-volume internal services through parallel processing
+    - Enabled teams to scale onboarding processes without increasing operational costs
+    - Built validation and retry logic for automated workflows
+
+- company: Nagarro / Newgen
+  role: Software Engineer / Senior Software Associate
+  location: India
+  start_date: "2015-01"
+  end_date: "2018-10"
+  description: |
+    Enterprise IT services and product development for BFSI (Banking, Financial Services, Insurance) clients.
+    Built data migration tools and optimized database performance for large-scale government automation projects.
+  technologies:
+    - Java
+    - SQL Server
+    - PostgreSQL
+    - Spring
+    - Hibernate
+  achievements:
+    - Reduced workflow processing time by 30% through SQL query optimization and background jobs
+    - Successfully delivered two large-scale government automation projects with 100,000+ users
+    - Built secure data migration tools with validation, logging, and rollback mechanisms
+    - Optimized stored procedures and indexing strategies for improved system performance

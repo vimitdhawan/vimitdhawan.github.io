@@ -1,0 +1,29 @@
+- name: "Algorithmic Toolbox"
+  provider: Coursera
+  date: "2017"
+  url: "https://www.coursera.org/account/accomplishments/verify/UJ7RTFNMSZ6Y"
+  description: "Master algorithmic programming techniques"
+
+- name: "Data Structures"
+  provider: Coursera
+  date: "2017"
+  url: "https://www.coursera.org/account/accomplishments/verify/TVD4E6MASME4"
+  description: "Advanced data structures and algorithms"
+
+- name: "Data Science in Python"
+  provider: Coursera
+  date: "2017"
+  url: "https://www.coursera.org/account/accomplishments/verify/P5NS3M6RM76T"
+  description: "Python programming for data science"
+
+- name: "Algorithms on Graphs"
+  provider: Coursera
+  date: "2017"
+  url: "https://www.coursera.org/account/accomplishments/records/G6443L29A3AJ"
+  description: "Graph algorithms and applications"
+
+- name: "Convolutional Neural Networks"
+  provider: Coursera
+  date: "2018"
+  url: "https://www.coursera.org/account/accomplishments/verify/VDRBEKWKK9WZ"
+  description: "Deep learning and neural networks"

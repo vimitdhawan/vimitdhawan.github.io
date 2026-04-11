@@ -1,0 +1,54 @@
+# Technical Projects Portfolio
+# Add your projects here as you build them
+
+- title: "Flight Booking Microservices"
+  description: |
+    Designed and implemented scalable microservices architecture for flight booking system 
+    handling millions of searches and bookings.
+  tech_stack:
+    - Scala
+    - Kafka
+    - Cassandra
+    - Docker
+    - Microservices
+  category: "professional"
+  status: "completed"
+  company: "Agoda"
+
+- title: "Quote Generation Engine"
+  description: |
+    Built intelligent quote generation system for internet connection services with 
+    complex pricing algorithms and workflow management.
+  tech_stack:
+    - Java
+    - Spring Boot
+    - MySQL
+    - REST APIs
+  category: "professional"
+  status: "completed"
+  company: "Orange"
+
+- title: "Web Conferencing Platform"
+  description: |
+    Developed real-time web conferencing solution with video streaming, 
+    file sharing, and collaborative features.
+  tech_stack:
+    - Java
+    - WebRTC
+    - Spring
+    - MySQL
+  category: "professional"
+  status: "completed"
+  company: "Nagarro"
+
+# Add your personal/open-source projects below:
+# - title: "Your Project Name"
+#   description: |
+#     Project description
+#   tech_stack:
+#     - Technology 1
+#     - Technology 2
+#   category: "personal" # or "open-source"
+#   status: "active" # or "completed" or "in-progress"
+#   github_url: "https://github.com/username/repo"
+#   demo_url: "https://demo-url.com"
