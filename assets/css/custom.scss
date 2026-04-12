@@ -143,8 +143,15 @@ details[open] summary {
    ========================================== */
 
 /* Hide Chirpy's auto-generated H1 on all tab pages */
-#core-wrapper article > h1:first-of-type {
+#core-wrapper article > h1:first-of-type,
+article h1.dynamic-title,
+h1.dynamic-title {
   display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
 }
 
 /* Make first H2 prominent as the main page heading */
