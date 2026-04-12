@@ -1,6 +1,6 @@
 ---
 icon: fas fa-briefcase
-order: 2
+order: 1
 title: Career
 ---
 
@@ -164,7 +164,7 @@ With over **10 years** in software development, I've built distributed backend s
       </p>
     </div>
     <div style="text-align: right;">
-      <span style="background: var(--label-color); padding: 0.4rem 0.8rem; border-radius: 20px; font-size: 0.85rem; white-space: nowrap;">
+      <span style="background: #4a90e2; color: white; font-weight: 600; padding: 0.4rem 0.8rem; border-radius: 20px; font-size: 0.85rem; white-space: nowrap;">
         2011 - 2015
       </span>
     </div>
@@ -182,7 +182,7 @@ With over **10 years** in software development, I've built distributed backend s
 <div style="text-align: center; padding: 2rem; background: var(--card-bg); border-radius: 10px; margin-top: 2rem;">
   <h3>Want to work together?</h3>
   <p>I'm always interested in hearing about new opportunities and collaborations.</p>
-  <a href="mailto:vimit0601@live.com" class="btn" style="display: inline-block; padding: 0.75rem 1.5rem; background: var(--link-color); color: white; border-radius: 5px; text-decoration: none; margin-top: 1rem;">
-    Get in Touch
+  <a href="https://www.linkedin.com/in/vimit-dhawan-3373179a/" target="_blank" class="btn" style="display: inline-block; padding: 0.75rem 1.5rem; background: #0077b5; color: white; border-radius: 5px; text-decoration: none; margin-top: 1rem; font-weight: 600;">
+    <i class="fab fa-linkedin"></i> Connect on LinkedIn
   </a>
 </div>

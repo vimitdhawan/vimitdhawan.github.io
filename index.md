@@ -1,6 +1,5 @@
 ---
-icon: fas fa-home
-order: 1
+layout: page
 title: Home
 ---
 

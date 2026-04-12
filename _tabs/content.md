@@ -1,6 +1,6 @@
 ---
 icon: fas fa-layer-group
-order: 3
+order: 2
 title: Content
 ---
 
@@ -30,6 +30,21 @@ Curated selection of my best videos and articles on tech, finance, and travel.
   </button>
 </div>
 
+<!-- Platform Filter Dropdown -->
+<div style="margin: 1rem 0 2rem 0;">
+  <label for="platform-filter" style="margin-right: 0.5rem; font-weight: 600; color: var(--text-color);">
+    <i class="fas fa-filter"></i> Platform:
+  </label>
+  <select id="platform-filter" style="padding: 0.5rem 1rem; border-radius: 5px; border: 2px solid var(--card-border-color); background: var(--card-bg); color: var(--text-color); cursor: pointer; font-size: 0.9rem; min-width: 180px;">
+    <option value="all">All Platforms</option>
+    <option value="YouTube">YouTube</option>
+    <option value="LinkedIn">LinkedIn</option>
+    <option value="Medium">Medium</option>
+    <option value="Instagram">Instagram</option>
+    <option value="Facebook">Facebook</option>
+  </select>
+</div>
+
 ---
 
 ## 📹 Featured Videos
@@ -37,7 +52,7 @@ Curated selection of my best videos and articles on tech, finance, and travel.
 {% assign featured_videos = site.data.videos | where: "featured", true %}
 {% if featured_videos.size > 0 %}
   {% for video in featured_videos %}
-  <div class="content-card video-card" data-category="{{ video.category | downcase }}" style="margin-bottom: 2.5rem; padding: 1.5rem; background: var(--card-bg); border-radius: 10px; border: 1px solid var(--card-border-color); transition: transform 0.2s, box-shadow 0.2s;">
+  <div class="content-card video-card" data-category="{{ video.category | downcase }}" data-platform="{{ video.platform }}" style="margin-bottom: 2.5rem; padding: 1.5rem; background: var(--card-bg); border-radius: 10px; border: 1px solid var(--card-border-color); transition: transform 0.2s, box-shadow 0.2s;">
     
     {% if video.youtube_id and video.youtube_id != "" %}
     <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 8px; margin-bottom: 1rem;">
@@ -97,7 +112,7 @@ Curated selection of my best videos and articles on tech, finance, and travel.
 {% assign featured_articles = site.data.articles | where: "featured", true %}
 {% if featured_articles.size > 0 %}
   {% for article in featured_articles %}
-  <div class="content-card article-card" data-category="{{ article.category | downcase }}" style="margin-bottom: 2.5rem; padding: 1.5rem; background: var(--card-bg); border-radius: 10px; border: 1px solid var(--card-border-color); transition: transform 0.2s, box-shadow 0.2s;">
+  <div class="content-card article-card" data-category="{{ article.category | downcase }}" data-platform="{{ article.platform }}" style="margin-bottom: 2.5rem; padding: 1.5rem; background: var(--card-bg); border-radius: 10px; border: 1px solid var(--card-border-color); transition: transform 0.2s, box-shadow 0.2s;">
     
     <div style="margin-bottom: 1rem;">
       <h3 style="margin: 0 0 0.5rem 0;">
@@ -177,3 +192,76 @@ Curated selection of my best videos and articles on tech, finance, and travel.
     </a>
   </div>
 </div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const filterButtons = document.querySelectorAll('.filter-btn');
+  const platformSelect = document.getElementById('platform-filter');
+  const contentCards = document.querySelectorAll('.content-card');
+
+  if (filterButtons.length === 0 || contentCards.length === 0) {
+    console.log('No filter buttons or content cards found');
+    return;
+  }
+
+  console.log('Content filtering initialized:', contentCards.length, 'cards found');
+
+  // Combined filter function - applies both category and platform filters
+  function applyFilters() {
+    const selectedCategory = document.querySelector('.filter-btn.active')?.getAttribute('data-category') || 'all';
+    const selectedPlatform = platformSelect?.value || 'all';
+
+    console.log('Applying filters - Category:', selectedCategory, 'Platform:', selectedPlatform);
+
+    contentCards.forEach(card => {
+      const cardCategory = card.getAttribute('data-category');
+      const cardPlatform = card.getAttribute('data-platform');
+      
+      const categoryMatch = selectedCategory === 'all' || cardCategory === selectedCategory;
+      const platformMatch = selectedPlatform === 'all' || cardPlatform === selectedPlatform;
+
+      if (categoryMatch && platformMatch) {
+        card.style.display = 'block';
+        card.style.opacity = '0';
+        setTimeout(() => {
+          card.style.transition = 'opacity 0.3s';
+          card.style.opacity = '1';
+        }, 10);
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  }
+
+  // Category filter buttons
+  filterButtons.forEach(button => {
+    button.addEventListener('click', function() {
+      // Remove active state from all buttons
+      filterButtons.forEach(btn => {
+        btn.classList.remove('active');
+        btn.style.background = 'var(--card-bg)';
+        btn.style.color = 'var(--text-color)';
+        btn.style.border = '2px solid var(--card-border-color)';
+        btn.style.borderBottom = 'none';
+      });
+
+      // Add active state to clicked button
+      this.classList.add('active');
+      this.style.background = 'var(--link-color)';
+      this.style.color = 'white';
+      this.style.border = 'none';
+
+      // Apply filters
+      applyFilters();
+    });
+  });
+
+  // Platform dropdown filter
+  if (platformSelect) {
+    platformSelect.addEventListener('change', function() {
+      console.log('Platform changed to:', this.value);
+      applyFilters();
+    });
+  }
+});
+</script>
