@@ -45,8 +45,13 @@ Curated selection of my best videos and articles on tech, finance, and travel.
   </select>
 </div>
 
-<!-- Load external filtering script -->
+<div style="display: none;">
+<!-- Force Jekyll to not strip this -->
+</div>
+
+{% raw %}
 <script src="/assets/js/content-filter.js"></script>
+{% endraw %}
 
 <hr style="border: 0; height: 2px; background: var(--card-border-color); margin: 3rem 0;">
 
