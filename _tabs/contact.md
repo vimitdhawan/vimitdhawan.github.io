@@ -1,6 +1,6 @@
 ---
 icon: fas fa-envelope
-order: 6
+order: 4
 title: Contact
 ---
 

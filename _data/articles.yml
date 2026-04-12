@@ -1,10 +1,36 @@
+# Featured Articles - Only these appear on Content Hub
+# To add new article: Copy template, fill fields, set featured: true
+
+# TEMPLATE:
+# - title: "Article Title"
+#   platform: "LinkedIn"  # or "Medium", "Dev.to", etc.
+#   platform_icon: "fab fa-linkedin"
+#   platform_color: "#0077b5"
+#   url: "https://full-url"
+#   date: "YYYY-MM-DD"
+#   category: "Tech"  # or "Finance", "Travel"
+#   featured: true
+#   read_time: "5 min"
+#   excerpt: |
+#     2-3 sentence summary
+#   tags:
+#     - Tag1
+#     - Tag2
+
+# Real articles (marked as featured):
 - title: "AWS Unification of accounts with zero downtime"
-  platform: LinkedIn
-  date: "2022-10-31"
+  platform: "LinkedIn"
+  platform_icon: "fab fa-linkedin"
+  platform_color: "#0077b5"
   url: "https://www.linkedin.com/pulse/aws-unification-accounts-zero-downtime-vimit-dhawan/"
+  date: "2022-10-31"
+  category: "Tech"
+  featured: true
+  read_time: "8 min"
   excerpt: |
-    This article is about migrating AWS services from the source to the destination account without downtime. 
-    Learn about the technical challenges and solutions for seamless cloud migration.
+    Technical guide to migrating AWS services from source to destination
+    account without downtime. Real-world solutions for seamless cloud
+    migration at enterprise scale.
   tags:
     - AWS
     - DevOps
@@ -12,25 +38,37 @@
     - Zero Downtime
 
 - title: "MySQL and SpringBoot Application inside Docker Container"
-  platform: LinkedIn
-  date: "2020-12-29"
+  platform: "LinkedIn"
+  platform_icon: "fab fa-linkedin"
+  platform_color: "#0077b5"
   url: "https://www.linkedin.com/pulse/mysql-springboot-application-inside-docker-container-vimit-dhawan/"
+  date: "2020-12-29"
+  category: "Tech"
+  featured: true
+  read_time: "6 min"
   excerpt: |
-    In this article, we will run MySQL inside a docker container, explore Docker networks, 
-    and learn about communication between containers and SpringBoot applications.
+    Step-by-step guide to running MySQL and SpringBoot inside Docker.
+    Exploring container networking, communication patterns, and best
+    practices for development environments.
   tags:
     - Docker
     - SpringBoot
     - MySQL
-    - Containerization
+    - Containers
 
 - title: "Create Generic and Improved Caching Docker File"
-  platform: LinkedIn
-  date: "2020-12-24"
+  platform: "LinkedIn"
+  platform_icon: "fab fa-linkedin"
+  platform_color: "#0077b5"
   url: "https://www.linkedin.com/pulse/create-generic-improved-caching-docker-file-vimit-dhawan/"
+  date: "2020-12-24"
+  category: "Tech"
+  featured: true
+  read_time: "5 min"
   excerpt: |
-    Learn how to create optimized Dockerfiles with improved caching strategies for faster builds 
-    and better development workflow.
+    Optimize your Dockerfiles with improved caching strategies for
+    faster builds and better development workflow. Practical tips for
+    production-ready containers.
   tags:
     - Docker
     - DevOps
@@ -38,14 +76,40 @@
     - Performance
 
 - title: "Functional Programming in Java"
-  platform: LinkedIn
-  date: "2020-11-15"
+  platform: "LinkedIn"
+  platform_icon: "fab fa-linkedin"
+  platform_color: "#0077b5"
   url: "https://www.linkedin.com/pulse/functional-programming-java-vimit-dhawan/"
+  date: "2020-11-15"
+  category: "Tech"
+  featured: true
+  read_time: "10 min"
   excerpt: |
-    Explore functional programming concepts in Java, including lambda expressions, streams, 
-    and how to write cleaner, more maintainable code.
+    Explore functional programming concepts in Java including lambda
+    expressions, streams, and how to write cleaner, more maintainable
+    code using functional paradigms.
   tags:
     - Java
     - Functional Programming
     - Best Practices
-    - Software Development
+    - Clean Code
+
+# Placeholder articles for design preview:
+- title: "[Placeholder] The Compound Interest Effect in Tech Careers"
+  platform: "Medium"
+  platform_icon: "fab fa-medium"
+  platform_color: "#000000"
+  url: "https://medium.com/"
+  date: "2024-03-01"
+  category: "Finance"
+  featured: true
+  read_time: "7 min"
+  excerpt: |
+    How small, consistent improvements in your career compound over
+    time, just like financial investments. Practical strategies for
+    long-term career growth.
+  tags:
+    - Career
+    - Finance
+    - Personal Growth
+    - Compound Interest

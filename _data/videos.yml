@@ -1,19 +1,87 @@
-# YouTube videos - Add your videos here as you publish them
-# Format:
-# - title: "Video Title"
-#   youtube_id: "VIDEO_ID" # Get from YouTube URL: youtube.com/watch?v=VIDEO_ID
-#   category: tech # or travel
-#   date: "2024-01-15"
-#   duration: "10:23"
-#   description: |
-#     Video description here
+# Featured Videos - Only these appear on Content Hub
+# To add new video: Copy template, fill fields, set featured: true
 
-# Example entries (replace with your actual videos):
-- title: "Coming Soon: Tech Tutorials & Travel Adventures"
-  youtube_id: ""
-  category: mixed
-  date: "2024-04-10"
-  duration: "TBD"
+# TEMPLATE:
+# - title: "Video Title"
+#   platform: "YouTube"  # or "Instagram", "Facebook"
+#   platform_icon: "fab fa-youtube"
+#   platform_color: "#ff0000"
+#   youtube_id: "VIDEO_ID"  # For YouTube embeds
+#   url: "https://full-url"
+#   date: "YYYY-MM-DD"
+#   duration: "MM:SS"
+#   category: "Tech"  # or "Finance", "Travel"
+#   featured: true
+#   description: |
+#     2-3 sentence description
+
+# Placeholder examples with your video:
+- title: "Skydiving in Pattaya - GoPro POV"
+  platform: "YouTube"
+  platform_icon: "fab fa-youtube"
+  platform_color: "#ff0000"
+  youtube_id: "JJGyUjZUbpM"
+  url: "https://www.youtube.com/watch?v=JJGyUjZUbpM"
+  date: "2024-07-30"
+  duration: "3:45"
+  category: "Travel"
+  featured: true
   description: |
-    Subscribe to my YouTube channel for upcoming tech tutorials, coding tips, 
-    and adventure travel vlogs from around the world!
+    Experience the ultimate adrenaline rush! Skydiving from 15,000 feet
+    over Pattaya, Thailand. Full GoPro POV footage.
+
+# Additional placeholder content (replace with real content):
+- title: "[Placeholder] AWS Cost Optimization: Save 50% on Infrastructure"
+  platform: "YouTube"
+  platform_icon: "fab fa-youtube"
+  platform_color: "#ff0000"
+  youtube_id: ""
+  url: "https://www.youtube.com/@LifeUnfiltered0601"
+  date: "2024-04-01"
+  duration: "12:00"
+  category: "Tech"
+  featured: true
+  description: |
+    Learn practical strategies to reduce AWS costs by 50%. Real-world
+    examples from DeliveryHero's infrastructure optimization.
+
+- title: "[Placeholder] Financial Independence for Software Engineers"
+  platform: "YouTube"
+  platform_icon: "fab fa-youtube"
+  platform_color: "#ff0000"
+  youtube_id: ""
+  url: "https://www.youtube.com/@LifeUnfiltered0601"
+  date: "2024-03-15"
+  duration: "15:30"
+  category: "Finance"
+  featured: true
+  description: |
+    Step-by-step guide to building wealth while working in tech.
+    Investment strategies, savings tips, and path to financial freedom.
+
+- title: "[Placeholder] Hidden Gems of Southeast Asia"
+  platform: "Instagram"
+  platform_icon: "fab fa-instagram"
+  platform_color: "#E4405F"
+  url: "https://www.instagram.com/dhawanvimit/"
+  date: "2024-02-20"
+  duration: "1:30"
+  category: "Travel"
+  featured: true
+  description: |
+    Quick travel reel showing lesser-known beautiful spots across
+    Thailand, Vietnam, and Cambodia.
+
+- title: "[Placeholder] Building Distributed Systems at Scale"
+  platform: "YouTube"
+  platform_icon: "fab fa-youtube"
+  platform_color: "#ff0000"
+  youtube_id: ""
+  url: "https://www.youtube.com/@LifeUnfiltered0601"
+  date: "2024-01-10"
+  duration: "18:45"
+  category: "Tech"
+  featured: true
+  description: |
+    Deep dive into distributed systems architecture. Lessons learned
+    from building scalable microservices at Agoda and DeliveryHero.

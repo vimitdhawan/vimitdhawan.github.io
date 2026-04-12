@@ -4,20 +4,17 @@ order: 2
 title: Career
 ---
 
+<div style="position: sticky; top: 80px; float: right; margin-left: 2rem; margin-bottom: 1rem; z-index: 100;">
+  <a href="/assets/files/Vimit_Dhawan_Resume.pdf" download style="display: inline-block; padding: 0.75rem 1.5rem; background: #dc3545; color: white; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.95rem; box-shadow: 0 4px 12px rgba(220, 53, 69, 0.3); transition: all 0.3s; white-space: nowrap;">
+    <i class="fas fa-download"></i> Download Resume
+  </a>
+</div>
+
+<div style="clear: both; margin-bottom: 1rem;"></div>
+
 ## Professional Journey
 
 With over **10 years** in software development, I've built distributed backend systems, optimized cloud infrastructure, and led cross-functional teams across leading tech companies.
-
-<div style="text-align: center; margin: 2rem 0; padding: 1.5rem; background: var(--card-bg); border-radius: 10px;">
-  <i class="fas fa-file-pdf" style="font-size: 3rem; color: #dc3545; margin-bottom: 1rem;"></i>
-  <h3>Download My Resume</h3>
-  <p style="color: var(--text-muted-color); margin-bottom: 1.5rem;">
-    Get my complete professional resume in PDF format
-  </p>
-  <a href="/assets/files/Vimit_Dhawan_Resume.pdf" download class="btn" style="display: inline-block; padding: 0.75rem 2rem; background: #dc3545; color: white; border-radius: 5px; text-decoration: none; font-weight: 600; transition: all 0.3s;">
-    <i class="fas fa-download"></i> Download Resume (PDF)
-  </a>
-</div>
 
 ---
 
@@ -34,7 +31,7 @@ With over **10 years** in software development, I've built distributed backend s
       </p>
     </div>
     <div style="text-align: right;">
-      <span style="background: var(--label-color); padding: 0.4rem 0.8rem; border-radius: 20px; font-size: 0.85rem; white-space: nowrap;">
+      <span style="background: var(--link-color); color: white; padding: 0.5rem 1rem; border-radius: 20px; font-size: 0.9rem; font-weight: 600; white-space: nowrap; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
         {{ job.start_date }} - {{ job.end_date }}
       </span>
     </div>
