@@ -4,6 +4,54 @@ order: 3
 title: Contact
 ---
 
+## Let's Connect!
+
+I'm always excited to connect with fellow developers, tech enthusiasts, adventure seekers, and anyone interested in collaboration or just having a great conversation about tech, AI, travel, or life!
+
+---
+
+## I'm Open To
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; margin: 2rem 0;">
+  <div style="padding: 1.5rem; background: var(--card-bg); border-radius: 10px; border-left: 4px solid var(--link-color);">
+    <h4 style="margin: 0 0 1rem 0;">
+      <i class="fas fa-handshake" style="color: var(--link-color);"></i> Collaborations
+    </h4>
+    <p style="font-size: 0.9rem; color: var(--text-muted-color);">
+      Open-source projects, technical initiatives, or interesting backend challenges
+    </p>
+  </div>
+
+  <div style="padding: 1.5rem; background: var(--card-bg); border-radius: 10px; border-left: 4px solid #28a745;">
+    <h4 style="margin: 0 0 1rem 0;">
+      <i class="fas fa-microphone" style="color: #28a745;"></i> Speaking Engagements
+    </h4>
+    <p style="font-size: 0.9rem; color: var(--text-muted-color);">
+      Tech conferences, meetups, podcasts about backend development, microservices, or AI
+    </p>
+  </div>
+
+  <div style="padding: 1.5rem; background: var(--card-bg); border-radius: 10px; border-left: 4px solid #17a2b8;">
+    <h4 style="margin: 0 0 1rem 0;">
+      <i class="fas fa-comments" style="color: #17a2b8;"></i> Consulting
+    </h4>
+    <p style="font-size: 0.9rem; color: var(--text-muted-color);">
+      System architecture, cloud migration, microservices design, and technical guidance
+    </p>
+  </div>
+
+  <div style="padding: 1.5rem; background: var(--card-bg); border-radius: 10px; border-left: 4px solid #ffc107;">
+    <h4 style="margin: 0 0 1rem 0;">
+      <i class="fas fa-coffee" style="color: #ffc107;"></i> Coffee Chats
+    </h4>
+    <p style="font-size: 0.9rem; color: var(--text-muted-color);">
+      Casual conversations about tech, travel, adventures, or life in Bangkok!
+    </p>
+  </div>
+</div>
+
+---
+
 ## Send Me a Message
 
 <div style="padding: 2.5rem; background: var(--card-bg); border-radius: 10px; border: 2px solid var(--card-border-color); margin: 3rem 0;">
@@ -99,54 +147,6 @@ title: Contact
 {% raw %}
 <script src="/assets/js/contact-form.js"></script>
 {% endraw %}
-
----
-
-## Let's Connect!
-
-I'm always excited to connect with fellow developers, tech enthusiasts, adventure seekers, and anyone interested in collaboration or just having a great conversation about tech, AI, travel, or life!
-
----
-
-## I'm Open To
-
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; margin: 2rem 0;">
-  <div style="padding: 1.5rem; background: var(--card-bg); border-radius: 10px; border-left: 4px solid var(--link-color);">
-    <h4 style="margin: 0 0 1rem 0;">
-      <i class="fas fa-handshake" style="color: var(--link-color);"></i> Collaborations
-    </h4>
-    <p style="font-size: 0.9rem; color: var(--text-muted-color);">
-      Open-source projects, technical initiatives, or interesting backend challenges
-    </p>
-  </div>
-
-  <div style="padding: 1.5rem; background: var(--card-bg); border-radius: 10px; border-left: 4px solid #28a745;">
-    <h4 style="margin: 0 0 1rem 0;">
-      <i class="fas fa-microphone" style="color: #28a745;"></i> Speaking Engagements
-    </h4>
-    <p style="font-size: 0.9rem; color: var(--text-muted-color);">
-      Tech conferences, meetups, podcasts about backend development, microservices, or AI
-    </p>
-  </div>
-
-  <div style="padding: 1.5rem; background: var(--card-bg); border-radius: 10px; border-left: 4px solid #17a2b8;">
-    <h4 style="margin: 0 0 1rem 0;">
-      <i class="fas fa-comments" style="color: #17a2b8;"></i> Consulting
-    </h4>
-    <p style="font-size: 0.9rem; color: var(--text-muted-color);">
-      System architecture, cloud migration, microservices design, and technical guidance
-    </p>
-  </div>
-
-  <div style="padding: 1.5rem; background: var(--card-bg); border-radius: 10px; border-left: 4px solid #ffc107;">
-    <h4 style="margin: 0 0 1rem 0;">
-      <i class="fas fa-coffee" style="color: #ffc107;"></i> Coffee Chats
-    </h4>
-    <p style="font-size: 0.9rem; color: var(--text-muted-color);">
-      Casual conversations about tech, travel, adventures, or life in Bangkok!
-    </p>
-  </div>
-</div>
 
 ---
 
